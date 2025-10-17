@@ -1,0 +1,8 @@
+torch
+transformers
+faiss-cpu
+sentence-transformers
+langchain
+pypdf
+fastapi
+uvicorn
